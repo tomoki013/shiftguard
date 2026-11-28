@@ -1,0 +1,36 @@
+# ShiftGuard sample schedule. Format: date,start,end,label
+# end <= start => the shift ends the next day. Empty start/end + label "off" = day off
+# (keeps schedule coverage explicit). Lines starting with '#' are comments
+# (shifts.py, build step 8, must skip them).
+#
+# Coverage: 2026-11-23 .. 2026-12-06. Reference clock: AGENT_NOW=2026-11-28T09:00+09:00.
+#
+# Fixture 03 (東都ガス ¥6,420, due 2026-11-29 date-only, bank transfer), worked by hand
+# from DESIGN §4 (busy = shift + 1 h commute before + 8 h recovery after a night shift;
+# free window = >=30 min inside 08:00-23:00 outside busy):
+#   busy  Sat 11-28 21:00-22:00 commute, 22:00 -> Sun 11-29 07:00 night shift,
+#         Sun 11-29 07:00-15:00 recovery, Sun 21:00-22:00 commute, 22:00 -> Mon 07:00 night.
+#   D     date-only + bank transfer => Sun 2026-11-29 15:00 (planning assumption, labelled).
+#         D - now = 30 h  => R2 (<48 h). D is on a night-shift end date => R5. D is a Sunday
+#         bank transfer => R8. D = 15:00 is exactly the end of the recovery buffer (R4 only
+#         if the buffer is treated as closed at its end).
+#   last free window before D = Sat 2026-11-28 09:00-21:00 (from now; 08:00-21:00 unclipped)
+#         => action_by = Sat 11-28 09:00 => R7 (< now+24 h).
+#   The DESIGN demo text "last free slot Sun 14:00-21:00" does NOT come out of these rules:
+#   with a 07:00 end the Sunday gap is 15:00-21:00, and it only counts if D were 23:59
+#   (i.e. not a bank transfer). The demo must quote the real step-8 output, not this note.
+date,start,end,label
+2026-11-23,,,off
+2026-11-24,,,off
+2026-11-25,09:00,18:00,day
+2026-11-26,09:00,18:00,day
+2026-11-27,,,off
+2026-11-28,22:00,07:00,night
+2026-11-29,22:00,07:00,night
+2026-11-30,,,off
+2026-12-01,09:00,18:00,day
+2026-12-02,09:00,18:00,day
+2026-12-03,13:00,22:00,late
+2026-12-04,,,off
+2026-12-05,09:00,18:00,day
+2026-12-06,,,off

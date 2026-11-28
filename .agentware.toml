@@ -1,0 +1,4 @@
+name = "ShiftGuard"
+track = "Life Admin"
+pitch = "An unattended life-admin agent for shift workers: turns bills and receipts into a ledger and shift-aware deadlines — and physically cannot send, pay, or delete."
+license = "MIT"

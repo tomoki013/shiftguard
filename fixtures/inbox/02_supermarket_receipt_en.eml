@@ -1,0 +1,27 @@
+From: Greenleaf Market <receipts@greenleaf-market.example.com>
+To: Kenji Sato <kenji.sato@example.com>
+Subject: Your Greenleaf Market receipt
+Date: Thu, 26 Nov 2026 18:40:00 +0900
+Message-ID: <rcpt-88213@greenleaf-market.example.com>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Thank you for shopping at Greenleaf Market!
+
+Store: Greenleaf Market - Bayside
+Date: Nov 26, 2026 18:31
+Receipt #: GM-88213
+
+Organic bananas          $2.49
+Whole milk 1gal          $4.29
+Sourdough loaf           $5.99
+Chicken thighs 2lb       $9.18
+Spinach                  $3.49
+Coffee beans 12oz       $13.56
+Subtotal                $38.99
+Tax                      $3.18
+Total                   $42.17
+
+Paid: VISA ending 4242
+Items: 6

@@ -1,0 +1,28 @@
+{
+  "_comment": "User-editable merchant -> category map. Keys are matched case-insensitively against the merchant name after NFKC normalisation.",
+  "merchants": {
+    "seven-eleven": "groceries",
+    "7-eleven": "groceries",
+    "セブン-イレブン": "groceries",
+    "lawson": "groceries",
+    "ローソン": "groceries",
+    "familymart": "groceries",
+    "ファミリーマート": "groceries",
+    "amazon": "shopping",
+    "アマゾン": "shopping",
+    "uniqlo": "clothing",
+    "ユニクロ": "clothing",
+    "starbucks": "dining",
+    "スターバックス": "dining",
+    "tokyo gas": "utilities",
+    "東京ガス": "utilities",
+    "tepco": "utilities",
+    "東京電力": "utilities",
+    "docomo": "phone",
+    "ドコモ": "phone",
+    "jr east": "transport",
+    "jr東日本": "transport",
+    "netflix": "subscriptions",
+    "spotify": "subscriptions"
+  }
+}
